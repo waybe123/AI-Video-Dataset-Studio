@@ -5,7 +5,7 @@ import subprocess
 from pathlib import Path
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+from runtime_paths import PROJECT_ROOT
 
 
 def start_worker(config_path):
@@ -39,14 +39,23 @@ def start_worker(config_path):
                 "expandable_segments:True"
             )
 
-    return subprocess.Popen(
-        [
+    if getattr(sys, "frozen", False):
+        command = [
+            sys.executable,
+            "--worker",
+            str(config_path)
+        ]
+    else:
+        command = [
             sys.executable,
             "-u",
             "-m",
             "backend.dataset_worker",
             str(config_path)
-        ],
+        ]
+
+    return subprocess.Popen(
+        command,
         cwd=str(PROJECT_ROOT),
         env=env,
         stdout=subprocess.PIPE,

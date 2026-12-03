@@ -1,3 +1,4 @@
+from runtime_paths import PROJECT_ROOT
 import cv2
 import torch
 import numpy as np
@@ -32,7 +33,7 @@ class ObjectDetector:
     ):
         if model_path is None:
             model_path = (
-                Path(__file__).resolve().parents[1]
+                PROJECT_ROOT
                 / "models"
                 / "grounding-dino-tiny"
             )

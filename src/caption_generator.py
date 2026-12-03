@@ -1,3 +1,4 @@
+from runtime_paths import PROJECT_ROOT
 
 from src.video_security import validate_local_video_path
 from src.video_integrity import validate_video_integrity
@@ -66,7 +67,7 @@ class CaptionGenerator:
 
             if selected_path is None:
                 selected_path = (
-                    Path(__file__).resolve().parents[1]
+                    PROJECT_ROOT
                     / "models"
                     / profile["model"]
                 )
@@ -154,7 +155,7 @@ class CaptionGenerator:
             "content": [
                 {
                     "type": "video",
-                    "video": video.as_uri(),
+                    "video": (str(video) if __import__('os').name == 'nt' else video.as_uri()),
                     "max_pixels": 360 * 640,
                     "fps": fps,
                     "max_frames": max_frames
@@ -327,7 +328,7 @@ class CaptionGenerator:
                 "content": [
                     {
                         "type": "video",
-                        "video": video.as_uri(),
+                        "video": (str(video) if __import__('os').name == 'nt' else video.as_uri()),
                         "max_pixels": 360 * 640,
                         "fps": fps,
                         "max_frames": max_frames

@@ -5,7 +5,7 @@ import uuid
 from pathlib import Path
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+from runtime_paths import PROJECT_ROOT
 
 
 def create_worker_config(job, root=None):

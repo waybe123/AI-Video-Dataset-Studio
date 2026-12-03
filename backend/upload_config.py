@@ -1,6 +1,6 @@
 from pathlib import Path
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+from runtime_paths import PROJECT_ROOT
 
 UPLOAD_ROOT = PROJECT_ROOT / "uploads"
 

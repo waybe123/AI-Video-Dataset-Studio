@@ -1,3 +1,4 @@
+from runtime_paths import PROJECT_ROOT
 import json
 from pathlib import Path
 
@@ -7,7 +8,7 @@ class ModelProfileEngine:
     def __init__(self, config_path=None):
         if config_path is None:
             config_path = (
-                Path(__file__).resolve().parents[1]
+                PROJECT_ROOT
                 / "configs/model_profiles.json"
             )
 

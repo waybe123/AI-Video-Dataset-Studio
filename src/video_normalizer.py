@@ -253,7 +253,6 @@ def normalize_video(
             "-nostdin", "-n",
             "-threads", "2",
             "-filter_threads", "2",
-            "-autorotate", "1",
             *secure_input_options(),
             "-i", str(source),
             "-map", "0:v:0",

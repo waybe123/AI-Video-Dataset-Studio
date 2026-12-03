@@ -6,7 +6,7 @@ from threading import RLock
 from uuid import uuid4
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+from runtime_paths import PROJECT_ROOT
 
 
 class JobStore:

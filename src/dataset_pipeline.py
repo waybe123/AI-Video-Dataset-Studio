@@ -113,6 +113,11 @@ class DatasetPipeline:
     def prepare_video(self, video_path):
         self.stats["input_videos"] += 1
 
+        from runtime_paths import prepare_safe_video_path
+
+        original_source = str(Path(video_path).resolve())
+        video_path = prepare_safe_video_path(video_path, self.work_dir)
+
         info = inspect_video(video_path)
 
         with self.profiler.measure("combined_video_probe"):
@@ -183,7 +188,7 @@ class DatasetPipeline:
 
         return {
             "source": processing_source,
-            "original_source": str(Path(video_path).resolve()),
+            "original_source": original_source,
             "vfr_normalized": (
                 timing["is_vfr"] and normalization["normalized"]
             ),

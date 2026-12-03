@@ -43,3 +43,11 @@ node_modules/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Windows build and runtime files
+/.venv-py311/
+/bin/
+/build/
+/dist/
+/dist-patched/
+/runtime/

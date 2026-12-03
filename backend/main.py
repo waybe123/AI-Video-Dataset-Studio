@@ -1,3 +1,7 @@
+from runtime_paths import PROJECT_ROOT, validate_windows_startup
+
+validate_windows_startup()
+
 from fastapi import FastAPI, Request
 from starlette.concurrency import run_in_threadpool
 from backend.upload_parser import parse_upload_files
@@ -27,7 +31,7 @@ def root():
     from fastapi import HTTPException
 
     index = (
-        Path(__file__).resolve().parents[1]
+        PROJECT_ROOT
         / "frontend" / "dist" / "index.html"
     )
 
@@ -50,7 +54,7 @@ def system_information():
     from pathlib import Path
     from src.hardware_profile import detect_hardware
 
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = PROJECT_ROOT
 
     hardware = detect_hardware()
     disk = shutil.disk_usage(project_root)
@@ -325,8 +329,19 @@ app.include_router(job_router)
 from backend.csrf_middleware import CSRFMiddleware
 from backend.auth_middleware import AuthenticationMiddleware
 
+import os
+
 app.add_middleware(CSRFMiddleware)
-app.add_middleware(AuthenticationMiddleware)
+
+if os.name == "nt" and os.environ.get("DATASET_STUDIO_DESKTOP") == "1":
+    from backend.local_access_middleware import LocalAccessMiddleware
+
+    app.add_middleware(
+        LocalAccessMiddleware,
+        port=int(os.environ["DATASET_STUDIO_LOCAL_PORT"])
+    )
+else:
+    app.add_middleware(AuthenticationMiddleware)
 
 
 # Production frontend assets
@@ -334,7 +349,7 @@ from pathlib import Path
 from fastapi.staticfiles import StaticFiles
 
 FRONTEND_DIST = (
-    Path(__file__).resolve().parents[1]
+    PROJECT_ROOT
     / "frontend" / "dist"
 )
 

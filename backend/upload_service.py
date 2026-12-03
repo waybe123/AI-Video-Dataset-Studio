@@ -76,8 +76,16 @@ def save_uploaded_video(file_object, filename):
     upload_dir = UPLOAD_ROOT / upload_id
     upload_dir.mkdir(parents=True, exist_ok=False)
 
-    destination = upload_dir / filename
-    temporary = upload_dir / (filename + ".part")
+    import os
+
+    storage_filename = (
+        "video" + Path(filename).suffix.lower()
+        if os.name == "nt"
+        else filename
+    )
+
+    destination = upload_dir / storage_filename
+    temporary = upload_dir / (storage_filename + ".part")
 
     total_bytes = 0
 
