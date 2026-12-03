@@ -1,5 +1,7 @@
 # AI Video Dataset Studio
 
+[![Install on RunPod](https://img.shields.io/badge/Install%20on%20RunPod-FF6B00?style=for-the-badge)](#runpod-installation)
+
 AI-powered video dataset preparation for generative video model training.
 
 ## Supported Models
@@ -34,7 +36,52 @@ PyTorch, CUDA, FFmpeg, OpenCV, Qwen2.5-VL and Grounding DINO.
 
 ## RunPod Installation
 
-RunPod installation instructions will be available after deployment validation.
+### 1. Create a GPU Pod
+
+- Ubuntu 24.04 and Python 3.12 recommended.
+- NVIDIA CUDA-compatible GPU and compatible drivers.
+- At least 60 GB of free storage recommended.
+- Root access and internet connection.
+- Expose HTTP port `7860` before deploying the Pod.
+
+### 2. Clone the Repository
+
+```bash
+cd /workspace
+git clone https://github.com/waybe123/AI-Video-Dataset-Studio.git
+cd AI-Video-Dataset-Studio
+```
+
+### 3. Install Dependencies and AI Models
+
+```bash
+bash scripts/install_runpod.sh
+```
+
+The script automatically installs system dependencies, Python packages,
+CUDA-enabled PyTorch, AI models and the React frontend.
+
+Review the third-party model licenses before installation.
+
+### 4. Start the Application
+
+```bash
+bash scripts/start_runpod.sh
+```
+
+Choose an access password containing at least 16 characters.
+
+### 5. Open the Application
+
+Open the RunPod Connect menu and select HTTP port `7860`.
+
+- Username: `studio`
+- Password: Your configured access password.
+
+Use persistent storage to retain models, videos and exported datasets.
+Always use password-protected startup.
+
+Clean installation validation is currently pending.
 
 ## Windows
 
