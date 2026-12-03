@@ -42,7 +42,18 @@ PyTorch, CUDA, FFmpeg, OpenCV, Qwen2.5-VL and Grounding DINO.
 - NVIDIA CUDA-compatible GPU and compatible drivers.
 - At least 60 GB of free storage recommended.
 - Root access and internet connection.
-- Expose HTTP port `7860` before deploying the Pod.
+- Configure HTTP ports `8888,7860` before deploying the Pod.
+  - `8888`: JupyterLab and terminal access.
+  - `7860`: AI Video Dataset Studio web interface.
+
+> [!WARNING]
+> Configure the required HTTP ports before deploying your RunPod instance.
+> Editing an existing Pod may recreate its container and cause data loss
+> on temporary container storage.
+>
+> Before changing Pod settings, back up your project, AI models,
+> source videos and exported datasets.
+> Use persistent storage for important files.
 
 ### 2. Clone the Repository
 
