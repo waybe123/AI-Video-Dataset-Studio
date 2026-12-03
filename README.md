@@ -92,7 +92,9 @@ Open the RunPod Connect menu and select HTTP port `7860`.
 Use persistent storage to retain models, videos and exported datasets.
 Always use password-protected startup.
 
-Clean installation validation is currently pending.
+Clean RunPod installation and application startup have been tested successfully.
+A Hugging Face download environment issue was identified and fixed.
+The updated installation script has not yet been rerun end-to-end.
 
 ## Windows
 
