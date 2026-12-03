@@ -1,0 +1,171 @@
+{
+  "wan22": {
+    "name": "Wan 2.2",
+    "developer": "Alibaba",
+    "trainer": "diffusion-pipe",
+    "status": "partially_verified",
+    "video_format": "mp4",
+    "codec": "h264",
+    "fps": 16,
+    "resolutions": {
+      "landscape": [
+        1280,
+        720
+      ],
+      "portrait": [
+        720,
+        1280
+      ],
+      "square": [
+        960,
+        960
+      ]
+    },
+    "frame_buckets": [
+      33,
+      65,
+      81
+    ],
+    "caption_format": "txt",
+    "caption_language": "en",
+    "caption_layout": "same_basename",
+    "keep_audio": false,
+    "aspect_ratio_bucketing": true,
+    "training_verified": false,
+    "variant": "Wan 2.2 T2V-A14B",
+    "dataset_config": "dataset.toml",
+    "bucket_mode": "size_buckets",
+    "trainer_revision": "c114c67eef87ef3a16eb82e4bb24c8ef700c26e4"
+  },
+  "hunyuan15": {
+    "name": "HunyuanVideo 1.5",
+    "developer": "Tencent",
+    "trainer": "diffusion-pipe",
+    "status": "partially_verified",
+    "video_format": "mp4",
+    "codec": "h264",
+    "fps": 24,
+    "resolutions": {
+      "landscape": [
+        1280,
+        720
+      ],
+      "portrait": [
+        720,
+        1280
+      ],
+      "square": [
+        960,
+        960
+      ]
+    },
+    "frame_buckets": [
+      49,
+      73,
+      121
+    ],
+    "caption_format": "txt",
+    "caption_language": "en",
+    "caption_layout": "same_basename",
+    "keep_audio": false,
+    "aspect_ratio_bucketing": true,
+    "training_verified": false,
+    "dataset_config": "dataset.toml",
+    "bucket_mode": "size_buckets",
+    "trainer_revision": "c114c67eef87ef3a16eb82e4bb24c8ef700c26e4"
+  },
+  "ltx_video": {
+    "name": "LTX-Video",
+    "developer": "Lightricks",
+    "trainer": "diffusion-pipe",
+    "status": "partially_verified",
+    "video_format": "mp4",
+    "codec": "h264",
+    "fps": 25,
+    "resolutions": {
+      "landscape": [
+        1280,
+        704
+      ],
+      "portrait": [
+        704,
+        1280
+      ],
+      "square": [
+        960,
+        960
+      ]
+    },
+    "frame_buckets": [
+      49,
+      73,
+      97,
+      121
+    ],
+    "caption_format": "txt",
+    "caption_language": "en",
+    "caption_layout": "same_basename",
+    "keep_audio": false,
+    "aspect_ratio_bucketing": true,
+    "training_verified": false,
+    "dataset_config": "dataset.toml",
+    "bucket_mode": "size_buckets",
+    "trainer_revision": "c114c67eef87ef3a16eb82e4bb24c8ef700c26e4"
+  },
+  "cogvideox": {
+    "name": "CogVideoX",
+    "developer": "Zhipu AI",
+    "trainer": "finetrainers",
+    "status": "partially_verified",
+    "variant": "CogVideoX-5B",
+    "video_format": "mp4",
+    "codec": "h264",
+    "fps": 8,
+    "resolutions": {
+      "landscape": [
+        720,
+        480
+      ]
+    },
+    "frame_buckets": [
+      49
+    ],
+    "caption_format": "txt",
+    "caption_language": "en",
+    "caption_layout": "same_basename",
+    "keep_audio": false,
+    "aspect_ratio_bucketing": false,
+    "training_verified": false,
+    "dataset_config": "training.json",
+    "bucket_mode": "video_resolution_buckets",
+    "trainer_revision": "684c0db37a97f3900b4dafdb5d21be9e84157c09"
+  },
+  "mochi1": {
+    "name": "Mochi 1",
+    "developer": "Genmo",
+    "trainer": "finetrainers-legacy",
+    "status": "partially_verified",
+    "video_format": "mp4",
+    "codec": "h264",
+    "fps": 30,
+    "resolutions": {
+      "landscape": [
+        848,
+        480
+      ]
+    },
+    "frame_buckets": [
+      163
+    ],
+    "caption_format": "txt",
+    "caption_language": "en",
+    "caption_layout": "same_basename",
+    "keep_audio": false,
+    "aspect_ratio_bucketing": false,
+    "training_verified": false,
+    "embedding_required": true,
+    "embedding_shape": "163x480x848",
+    "bucket_mode": "fixed",
+    "trainer_revision": "684c0db37a97f3900b4dafdb5d21be9e84157c09"
+  }
+}

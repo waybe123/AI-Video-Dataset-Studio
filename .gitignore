@@ -1,0 +1,45 @@
+# AI model weights
+/models/
+
+# Runtime and user data
+/datasets/
+/uploads/
+/outputs/
+/jobs/
+
+# Tests and development backups
+/tests/
+/references/
+/environment_backup/
+*.bak
+*.backup
+*.auth-backup
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+/frontend/dist/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+*.part
+*.zip
+*.tar
+*.tar.gz
+
+# Operating system
+.DS_Store
+Thumbs.db
