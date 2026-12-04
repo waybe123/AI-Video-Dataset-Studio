@@ -2,7 +2,7 @@ accelerate==1.16.0
 av==19.0.2
 bitsandbytes==0.50.2
 decord==0.6.0
-fastapi==0.165.0
+fastapi==0.115.12
 huggingface-hub==0.36.2
 ImageHash==4.3.2
 numpy==2.5.4
@@ -17,7 +17,7 @@ requests==2.34.2
 safetensors==0.8.0
 scenedetect==0.6.7.1
 scipy==1.18.1
-starlette==1.10.0
+starlette==0.46.2
 tokenizers==0.22.2
 tomli-w==1.2.0
 transformers==4.57.3
