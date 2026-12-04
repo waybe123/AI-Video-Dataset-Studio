@@ -1,3 +1,5 @@
+﻿[![Download for Windows](https://img.shields.io/badge/Download-Windows_Setup-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/AI-Video-Dataset-Studio/releases/download/v1.0.0/AI.Video.Dataset.Studio.Setup.exe)
+
 # AI Video Dataset Studio
 
 [![Install on RunPod](https://img.shields.io/badge/Install%20on%20RunPod-FF6B00?style=for-the-badge)](#runpod-installation)
@@ -116,3 +118,4 @@ Qwen2.5-VL-3B-Instruct is restricted to non-commercial
 research and evaluation unless separately licensed.
 
 See the licenses directory for model licenses and image credits.
+
