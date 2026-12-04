@@ -23,7 +23,7 @@ python -m pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index
 python -m pip install -r requirements.txt
 
 echo "[5/7] Downloading AI models..."
-HF_HUB_ENABLE_HF_TRANSFER=0 python scripts/download_models.py
+HF_HUB_DISABLE_XET=1 HF_HUB_ENABLE_HF_TRANSFER=0 HF_XET_HIGH_PERFORMANCE=0 python scripts/download_models.py
 
 echo "[6/7] Building frontend..."
 cd frontend
