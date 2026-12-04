@@ -95,13 +95,24 @@ Open the RunPod Connect menu and select HTTP port `7860`.
 Use persistent storage to retain models, videos and exported datasets.
 Always use password-protected startup.
 
-Clean RunPod installation and application startup have been tested successfully.
-A Hugging Face download environment issue was identified and fixed.
-The updated installation script has not yet been rerun end-to-end.
+The model downloader includes:
+
+- Automatic download retries.
+- Standard HTTP and Hugging Face Xet fallback.
+- Adaptive download concurrency.
+- Resumable downloads where supported.
+- Extended connection timeouts.
+- Reuse of previously downloaded model files.
+
+If installation fails, rerun the installation command to resume.
+
+The updated download system is pending end-to-end validation.
 
 ## Windows
 
-Windows standalone release is in preparation.
+Windows standalone release v1.0.0 is available.
+
+Use the Download for Windows button at the top of this page to download the installer.
 
 ## Validation Status
 
