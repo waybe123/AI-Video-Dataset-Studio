@@ -1,6 +1,9 @@
 ﻿
 
 # AI Video Dataset Studio
+
+<img width="1920" height="1235" alt="AI-Video-Dataset-Studıo-picture" src="https://github.com/user-attachments/assets/f148b9d3-4027-42ea-9aa1-1ab40e5e31e3" />
+
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/waybe123/AI-Video-Dataset-Studio/releases/download/v1.0.0/AI.Video.Dataset.Studio.Setup.exe)
 
 [![Install on RunPod](https://img.shields.io/badge/Install%20on%20RunPod-FF6B00?style=for-the-badge)](#runpod-installation)
